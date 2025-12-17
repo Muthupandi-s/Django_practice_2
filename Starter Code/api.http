@@ -1,0 +1,68 @@
+GET http://127.0.0.1:8000/product/ HTTP/1.1
+
+###
+POST http://127.0.0.1:8000/product/ HTTP/1.1
+Content-Type : application/json
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY0ODczMjY1LCJpYXQiOjE3NjQ4NzI5NjUsImp0aSI6ImE1NGZmMWYyOWJjMzQ4YTA4NmJkYjczNDJiYjUzNmU2IiwidXNlcl9pZCI6IjMifQ.8jvdbUPz_2PZ1wll0xTpTnTL57swfJn3RNyxV7fRSE0
+
+{
+    "name" : "gadget",
+    "price": 306.00,
+    "stock": 33,
+    "description": "get more buy more"
+}
+
+
+
+###
+GET http://127.0.0.1:8000/product/3/ HTTP/1.1
+###
+
+PUT http://127.0.0.1:8000/product/1/  HTTP/1.1
+Content-Type: application/json
+
+{
+   "description": "get more buy more",
+  "name": "A Scanner Darkling",
+  "price": "13.99",
+  "stock": 5
+}
+###
+
+DELETE  http://127.0.0.1:8000/product/2/  HTTP/1.1
+Content-Type: application/json
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY0OTQ2MTI5LCJpYXQiOjE3NjQ5NDU4MjksImp0aSI6IjllZTA4OTNmNDVkMjQ1MWU4N2ViZTc1NDFjY2IwZjE1IiwidXNlcl9pZCI6IjIifQ.vmaf9QOH8Z7HYbQnYERA2mcEPAUqLcjVM467wXIHXpw
+
+###
+POST http://127.0.0.1:8000/api/token/ HTTP/1.1
+Content-Type : application/json
+
+{
+    "username" : "muthu",
+    "password" : "muthu"
+}
+
+
+###
+
+GET http://127.0.0.1:8000/order/1c6759f3-90ae-4dc5-b84a-a9b50a9db039/ HTTP/1.1
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY1MzQ4Mzc0LCJpYXQiOjE3NjUzNDgwNzQsImp0aSI6ImVjY2E3NDg3ZjM1OTQ3ZTY4YzA2OTcwODVjZDczYTIyIiwidXNlcl9pZCI6IjIifQ.S7mx-0Ns6YD3ecx9QXfMtoKlMYxfTomAgWCTJXuR-wA
+
+###
+POST http://127.0.0.1:8000/order/ HTTP/1.1
+Content-Type : application/json 
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY1NTIyNjU4LCJpYXQiOjE3NjU1MjIzNTgsImp0aSI6IjFkOTJiNDE3NDlhNTRjNjA4YzY3NTRmM2ExM2U3YzNmIiwidXNlcl9pZCI6IjIifQ.fYcoCiqxcGvTCg-yY_883mhSaHP0Wj1VZsY6YTKLfpE
+
+{
+    "status":"pending",
+    "items": [
+        {
+            "product": 4,
+            "quantity":2
+        },
+        {
+            "product":3,
+            "quantity":1
+        }
+    ]
+}
